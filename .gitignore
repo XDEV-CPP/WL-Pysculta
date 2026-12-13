@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+env/
+
+# Packaging artifacts
+*.whl
+*.tar.gz
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local outputs
+out/
+*.log
+session.jsonl
+
+# WorkBuddy project data
+.workbuddy-ai/

@@ -1,0 +1,13 @@
+# Multi-part assembly: bevelled plate, a boss sitting on it, two pins
+units("mm")
+plate = box(80, 60, 5, z0=0)
+  | bevel(vertical, 4, segs=2)
+  | cut(cyl(3, 20), at=[(-30 + 20*i, 0, 0) for i in range(4)])
+  | mat("aluminium", color=(0.78, 0.80, 0.83), metallic=0.85, roughness=0.3)
+
+boss = cyl(6, 10, segs=32, z0=0)
+  | cut(cyl(3.2, 30))
+  | on(plate)
+  | mat("brass", color=(0.80, 0.64, 0.26), metallic=0.9, roughness=0.25)
+
+pins = cyl(2.9, 24, segs=24) | cut(cyl(2.0, 30)) | on(plate) | align(x, center, 20) | move(0, 20, 0)

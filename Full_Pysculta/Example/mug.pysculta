@@ -1,0 +1,5 @@
+# Ceramic mug: shelled body plus swept arc handle
+_body = cyl(0.5, 1.0, segs=32, z0=0) | shell(0.08, open_top=true)
+_handle = arc_tube(center=(0.48, 0, 0.5), rx=0.26, rz=0.28, start=-85, end=85, r=0.065)
+mug = _body | add(_handle)
+  | mat("terracotta", color=(0.72, 0.36, 0.24), metallic=0.0, roughness=0.72)

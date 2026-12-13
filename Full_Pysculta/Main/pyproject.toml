@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pysculta"
+version = "0.4.6"
+description = "Pure-Python headless polyhedral 3D modelling engine with CLI and MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "mapbox-earcut>=1.0",
+    "fonttools>=4.40",
+]
+
+[project.scripts]
+pysculta = "pysculta.cli:main"
+pysculta-mcp = "pysculta.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["pysculta*"]
+

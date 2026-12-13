@@ -1,0 +1,5 @@
+# Helical threaded hex bolt
+_head = cyl(0.7, 0.4, segs=6, z0=0)
+_shank = thread(0.32, 0.42, 0.16, 6) | align_z0(0.38)
+bolt = _head | add(_shank)
+  | mat("titanium", color=(0.74, 0.78, 0.84), metallic=0.92, roughness=0.22)
